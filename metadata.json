@@ -1,0 +1,6 @@
+{
+  "name": "Umais Construction",
+  "description": "Premium and sturdy construction services specializing in home building, luxury renovations, architecture, and interior design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
